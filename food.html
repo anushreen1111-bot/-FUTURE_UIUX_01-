@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Foodie Restaurant</title>
+  <link rel="stylesheet" href="food.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Foodie Restaurant</h1>
+      <p class="tag">Fresh home food</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="categories">
+      <button class="cat-btn active" data-cat="starters">Starters</button>
+      <button class="cat-btn" data-cat="main">Main Course</button>
+      <button class="cat-btn" data-cat="beverages">Beverages</button>
+      <button class="cat-btn" data-cat="desserts">Desserts</button>
+    </section>
+
+    <section id="menu">
+      <!-- Starters -->
+      <div class="menu-grid" data-cat="starters">
+        <article class="card">
+          <img src="images/starter1.jpg" alt="Paneer Tikka" />
+          <div class="card-body">
+            <h3>Paneer Tikka</h3>
+            <p class="price">₹120</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/starter2.jpg" alt="Chicken Kebabs" />
+          <div class="card-body">
+            <h3>Chicken Kebabs</h3>
+            <p class="price">₹200</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/starter3.jpg" alt="Malai Chaap Dry" />
+          <div class="card-body">
+            <h3>Malai Chaap Dry</h3>
+            <p class="price">₹220</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/starter4.jpg" alt="Kurkure Chaap" />
+          <div class="card-body">
+            <h3>Kurkure Chaap</h3>
+            <p class="price">₹230</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Main Course -->
+      <div class="menu-grid hidden" data-cat="main">
+        <article class="card">
+          <img src="images/main1.jpg" alt="Paneer Matar" />
+          <div class="card-body">
+            <h3>Paneer Matar</h3>
+            <p class="price">₹330</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/main2.jpg" alt="Veg Hydrabadi" />
+          <div class="card-body">
+            <h3>Veg Hydrabadi</h3>
+            <p class="price">₹285</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/main3.jpg" alt="Palak Paneer" />
+          <div class="card-body">
+            <h3>Palak Paneer</h3>
+            <p class="price">₹239</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/main4.jpg" alt="Veg Mewadi" />
+          <div class="card-body">
+            <h3>Veg Mewadi</h3>
+            <p class="price">₹285</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Beverages -->
+      <div class="menu-grid hidden" data-cat="beverages">
+        <article class="card small">
+          <img src="images/pepsi.jpg" alt="Pepsi" />
+          <div class="card-body">
+            <h3>Pepsi</h3>
+            <p class="price">₹65</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card small">
+          <img src="images/limca.jpg" alt="Limca" />
+          <div class="card-body">
+            <h3>Limca</h3>
+            <p class="price">₹42</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card small">
+          <img src="images/soda.jpg" alt="Soda" />
+          <div class="card-body">
+            <h3>Soda</h3>
+            <p class="price">₹20</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card small">
+          <img src="images/mineral.jpg" alt="Mineral Water" />
+          <div class="card-body">
+            <h3>Mineral Water</h3>
+            <p class="price">₹20</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Desserts -->
+      <div class="menu-grid hidden" data-cat="desserts">
+        <article class="card">
+          <img src="images/dessert1.jpg" alt="Strawberry Cupcake" />
+          <div class="card-body">
+            <h3>Strawberry Cupcake</h3>
+            <p class="price">₹125</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/dessert2.jpg" alt="Blueberry Cheese" />
+          <div class="card-body">
+            <h3>Blueberry Cheese</h3>
+            <p class="price">₹195</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/dessert3.jpg" alt="Cheesecake" />
+          <div class="card-body">
+            <h3>Cheesecake</h3>
+            <p class="price">₹155</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/dessert4.jpg" alt="New York Style Baked Cheesecake" />
+          <div class="card-body">
+            <h3>New York Style</h3>
+            <p class="price">₹725</p>
+            <div class="controls">
+              <input type="number" class="qty" min="1" value="1"/>
+              <button class="add">Add to cart</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <aside class="cart">
+      <h2>Cart</h2>
+      <ul id="cart-items"></ul>
+      <div class="cart-total">Total: ₹<span id="cart-total">0</span></div>
+      <button id="checkout" disabled>Checkout</button>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
